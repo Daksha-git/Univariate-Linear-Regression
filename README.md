@@ -1,4 +1,8 @@
 # Implementation of Univariate Linear Regression
+## Name : DAKSHA C
+## Register No : 212224230048
+
+
 ## Aim:
 To implement univariate Linear Regression to fit a straight line using least squares.
 ## Equipment’s required:
